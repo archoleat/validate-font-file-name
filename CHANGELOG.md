@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.2.11](https://github.com/archoleat/validate-font-file-name/compare/v1.2.10...v1.2.11) (2026-12-01)
+
+### Documentation
+
+* explain Node regression test entry points ([47e8003](https://github.com/archoleat/validate-font-file-name/commit/47e8003278ed651203706f485350f4a740071710))
+
 ## [1.2.10](https://github.com/archoleat/validate-font-file-name/compare/v1.2.9...v1.2.10) (2026-11-09)
 
 ### Bug Fixes
