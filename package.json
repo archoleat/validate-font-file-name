@@ -42,7 +42,7 @@
   },
   "dependencies": {
     "@archoleat/notifier": "^1.1.9",
-    "@archoleat/reglib": "^1.10.1"
+    "@archoleat/reglib": "^1.10.7"
   },
   "devDependencies": {
     "@archoleat/commitlint-define-config": "^1.1.2",
