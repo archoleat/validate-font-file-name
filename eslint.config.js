@@ -1,4 +1,4 @@
-import { defineFlatConfig } from 'eslint-define-config';
+import { defineConfig } from 'eslint/config';
 import globals from 'globals';
 import importPlugin from 'eslint-plugin-import';
 import importSortPlugin from 'eslint-plugin-simple-import-sort';
@@ -6,9 +6,9 @@ import parser from '@typescript-eslint/parser';
 import prettierConfig from 'eslint-config-prettier';
 import unicornPlugin from 'eslint-plugin-unicorn';
 
-export default defineFlatConfig([
+export default defineConfig([
   {
-    files: ['src/**/*.ts'],
+    files: ['src/**/*.ts', 'specs/**/*.ts'],
     languageOptions: {
       parser,
       globals: {
@@ -34,13 +34,7 @@ export default defineFlatConfig([
     },
     rules: {
       'import/exports-last': 'error',
-      'import/extensions': [
-        'error',
-        {
-          pattern: { ts: 'always' },
-          pathGroupOverrides: [{ pattern: '#*/**/*.js', action: 'ignore' }],
-        },
-      ],
+      'import/extensions': ['error', { ts: 'always' }],
       'import/group-exports': 'error',
       'import/no-commonjs': 'error',
       'import/no-default-export': 'off',
